@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36483805/README.md)
 <p align="center">
   <img src="assets/header.svg" alt="Nikita Veliev, Software Engineer. Backend, Computer Vision, Edge AI, IoT" width="100%" />
 </p>
